@@ -1,0 +1,14 @@
+name: An idea
+description: Tell me what you'd like next
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: "Everything here is public. Please leave out your Groq key, notes, messages and other people's details."
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would you like it to do?
+      description: What would it help you with?
+    validations:
+      required: true

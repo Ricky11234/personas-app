@@ -1,0 +1,22 @@
+Personas
+Copyright (c) 2026 Abhinav. All rights reserved.
+
+You may:
+- download, install and use Personas for free, for yourself
+- send feedback, ideas and problem reports
+
+Without written permission from Abhinav, you may not:
+- sell Personas, rent it, or charge for access to it
+- copy it for others, share it or upload it elsewhere (sharing a link to the official download page is fine)
+- change it or make something else from it, including its characters, drawings, text and code
+- take it apart to get its source code, except where the law gives you that right
+- say that you made it, or remove this notice
+
+What you write in Personas, and the files you add, stay yours. If you send feedback, it may be used to improve Personas
+without payment or credit.
+
+Personas uses other people's software. Those parts keep their own licences, which come with the app, and nothing here limits
+the rights those licences give you.
+
+Personas is provided "as is", without any promise that it works, is correct or suits your needs. AI answers can be wrong. As far
+as the law allows, Abhinav is not responsible for any loss or damage from using it.

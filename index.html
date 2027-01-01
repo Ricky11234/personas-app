@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Personas: AI characters that each know one side of you</title>
+<meta name="description" content="A free Windows app with separate AI characters for study, family and anything else. Each has its own memory, kept on your laptop.">
+<link rel="icon" href="img/study.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<nav aria-label="Main">
+  <a class="logo" href="index.html"><img src="img/study.png" alt="" width="32" height="32">Personas</a>
+  <a class="wide" href="index.html#what">What it does</a><a href="index.html#install">Install</a><a href="privacy.html">Privacy</a><a href="https://github.com/Ricky11234/personas-app/issues/new/choose">Feedback</a>
+</nav>
+<main id="main">
+<header>
+  <h1><img src="img/name.png" alt="Personas" width="2100" height="498"></h1>
+  <div class="start"><p class="lead">A small crowd of helpful characters, living quietly on your laptop</p>
+    <p class="get"><span>Free, for Windows 11, about 15 MB</span><a class="go" href="https://github.com/Ricky11234/personas-app/releases/latest/download/Personas-Setup-1.0.0.exe">Download Personas</a></p></div>
+  <img class="scene" src="img/crowd.png" alt="Three personas peek over a hill while two children, a puppy and a frog play by a river" width="2400" height="1001">
+</header>
+
+<section id="what">
+  <h2 class="big">You’re not the same person in class and at dinner</h2>
+  <p class="lead">So why should your assistant be? Each persona has one job, its own way of talking and its own memory. What you tell one, the others never hear about.</p>
+</section>
+
+<section class="rooms">
+<div class="room study">
+  <div class="say"><h2>Study has read your notes</h2>
+    <p>Add a PDF and ask away. You get an answer, the page it came from, and the exact passage, so you can check it.</p>
+    <ul><li>Summarises a whole PDF, section by section</li><li>Saves requests you use often, like “Make 10 MCQs on deadlocks”</li><li>Answers a repeated question from memory, for free</li></ul></div>
+  <img class="app" src="img/app-study.png" alt="Study explains why a deadlock needs four conditions, and shows the passages from page 12 and 13 of the notes" width="2560" height="1600" loading="lazy">
+</div>
+
+<div class="room friends">
+  <div class="say"><h2>Friends &amp; Family never forgets a birthday</h2>
+    <p>It counts the days, and drafts a message in the way you talk to each person. Nothing leaves your laptop, and nothing opens without your yes.</p>
+    <ul><li>Dates are worked out by the app, not guessed by AI</li><li>Asks for missing details before it writes</li><li>You press send yourself, always</li></ul></div>
+  <img class="app" src="img/app-friends.png" alt="Friends and Family asks before opening a birthday message in your mail app, with Deny and Allow once" width="2560" height="1600" loading="lazy">
+</div>
+
+<div class="room own">
+  <div class="say"><h2>Then make your own</h2>
+    <p>A maths teacher, an interview coach, a strict gran. Give it a name, a job and a face, and choose where it runs.</p>
+    <p class="faces"><img src="img/beanie.png" alt="A bearded man in an orange beanie" width="600" height="600" loading="lazy"><img src="img/granny.png" alt="A grandmother with pink glasses" width="600" height="600" loading="lazy"><img src="img/scarf.png" alt="A woman in a teal headscarf" width="600" height="600" loading="lazy"><img src="img/curls.png" alt="A person with curly hair and red headphones" width="600" height="600" loading="lazy"></p></div>
+  <img class="app" src="img/app-make.png" alt="The form for making a persona, filled in for a maths teacher" width="2560" height="1800" loading="lazy">
+</div>
+</section>
+
+<section class="plain">
+  <div><h2 class="big">Your files and memory <span class="marker">stay on your laptop</span></h2>
+    <p class="lead">Study sends Groq, an AI service, only what a question needs, or the full text when you ask for a summary. Friends &amp; Family never uses it. There’s no account, no ads and no tracking.</p>
+    <p class="lead"><a href="privacy.html">See exactly what is sent, and when</a></p></div>
+  <img src="img/elephant.png" alt="" width="420" height="420" loading="lazy">
+</section>
+
+<section id="install">
+  <h2 class="big">Install it in four steps</h2>
+  <ol class="steps">
+    <li><h3>Download</h3><p><a href="https://github.com/Ricky11234/personas-app/releases/latest/download/Personas-Setup-1.0.0.exe">Get the installer</a> from this page only. You don’t need to be an administrator.</p></li>
+    <li><h3>Get past the blue warning</h3><p>Windows may say “Windows protected your PC”, because the app isn’t signed with a paid certificate. Press <b>More info</b>, then <b>Run anyway</b>. If you’d rather not, that’s fine too.</p></li>
+    <li><h3>Add a free Groq key for Study</h3><p>Make your own key at <a href="https://console.groq.com/keys">console.groq.com/keys</a> and paste it into the app. Groq’s free plan has a daily limit.</p></li>
+    <li><h3>Add Ollama, if you want drafts</h3><p>Birthdays work straight away. Message drafts and private personas need <a href="https://ollama.com">Ollama</a> and one 5.2 GB download. Then type this in a terminal: <code class="line">ollama pull qwen3:8b-q4_K_M</code></p></li>
+  </ol>
+  <dl class="know">
+    <div><dt>What your laptop needs</dt><dd>Windows 11, 64-bit. Other versions haven’t been tested. Message drafts also need about 6 GB of free memory.</dd></div>
+    <div><dt>AI makes mistakes</dt><dd>Check anything important against your notes, and read every draft before you send it.</dd></div>
+    <div><dt>English only, for now</dt><dd>The personas read and reply in English. Pictures and scanned pages in a PDF aren’t read.</dd></div>
+  </dl>
+</section>
+
+<section id="feedback" class="plain">
+  <div><h2 class="big">Something odd? Something missing?</h2>
+    <p class="lead">Tell me what broke or what you’d like next. You need a free GitHub account, and what you write there is public, so leave out keys, notes and personal details.</p>
+    <p class="get"><a class="go" href="https://github.com/Ricky11234/personas-app/issues/new/choose">Send feedback</a></p></div>
+  <img src="img/duck.png" alt="" width="420" height="450" loading="lazy">
+</section>
+</main>
+<footer>
+  <p>Made by <a href="https://github.com/Ricky11234">Abhinav</a>. Free to use, not for sale. <a href="LICENSE.txt">Licence</a></p>
+</footer>
+</body>
+</html>

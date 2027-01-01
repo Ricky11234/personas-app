@@ -1,0 +1,26 @@
+name: Something went wrong
+description: Tell me what broke
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Everything here is public. Please leave out your Groq key, notes, messages and other people's details."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you expect instead?
+    validations:
+      required: true
+  - type: dropdown
+    id: where
+    attributes:
+      label: Where?
+      options: [Installing or opening, Study, Friends & Family, A persona I made, Something else]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Your Windows and Personas versions
+      placeholder: Windows 11, Personas 1.0.0

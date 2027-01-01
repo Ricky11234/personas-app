@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<title>Privacy · Personas</title>
+<meta name="description" content="What Personas keeps on your laptop, what it sends, and when.">
+<link rel="icon" href="img/study.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<nav aria-label="Main">
+  <a class="logo" href="index.html"><img src="img/study.png" alt="" width="32" height="32">Personas</a>
+  <a class="wide" href="index.html#what">What it does</a><a href="index.html#install">Install</a><a href="privacy.html" aria-current="page">Privacy</a><a href="https://github.com/Ricky11234/personas-app/issues/new/choose">Feedback</a>
+</nav>
+<main id="main">
+<article>
+  <h1 class="big">What stays, and what leaves</h1>
+  <p class="lead">Personas has no account, no ads and no tracking. Its maker can’t see anything you type or add. This page lists everything that can leave your laptop.</p>
+  <p class="note">Last changed 1 January 2027, for version 1.0.0</p>
+
+  <div class="table"><table>
+    <tr><th>What you do</th><th>What leaves your laptop</th></tr>
+    <tr><td>Use Friends &amp; Family</td><td>Nothing</td></tr>
+    <tr><td>Use a persona set to “This computer”</td><td>Nothing</td></tr>
+    <tr><td>Ask Study, or a persona set to Groq</td><td>Your question, a few matching passages from its notes, recent messages, what you said in older chats, and everything under Always remember</td></tr>
+    <tr><td>Press Summarise, then Start</td><td>All the text of that one note</td></tr>
+    <tr><td>Open a draft in email</td><td>Nothing by itself. Your mail app opens with the text, and you press send</td></tr>
+  </table></div>
+
+  <h2>What stays</h2>
+  <p>Notes, chats, people, birthdays and everything you ask it to remember are kept on your computer, in <code>%LOCALAPPDATA%\Personas</code>. Each persona has its own file and can’t open another’s. These files aren’t encrypted, so someone who can use your Windows account can read them.</p>
+  <p>Your own name and birthday, under About me, are shared by your personas. The app never adds them to what it sends to Groq. If you type them in a message to Study, they go with that message.</p>
+
+  <h2>Groq</h2>
+  <p>Groq is the company that runs the AI behind Study. You use your own key, so its rules apply to you directly. Groq says it doesn’t keep what you send by default, but may keep it for up to 30 days to fix faults or look into misuse, on servers in the United States. You can turn that off in your Groq account. Read <a href="https://console.groq.com/docs/your-data">Groq’s own page about your data</a>, because it can change.</p>
+  <p>Your key is encrypted for your Windows account, sent only to Groq and never shown again. Other programs running under your account could still open it, so remove it if you stop using the app.</p>
+
+  <h2>Other programs</h2>
+  <p>Ollama runs the private AI on your own computer. The app asks before using it, once each time you open the app. Before it opens your mail app, or starts jevos, an optional helper for tidying old chats, it asks every time. While the app runs, a lock stops it from starting anything else, or opening files outside its own folders. It reads a file only when you add it. The lock is a strong safety net, not a perfect one.</p>
+  <p>An audit log on your computer lists what the AI and the app did, and what you allowed. It never holds your messages, notes or replies, and the AI can’t read or change it.</p>
+
+  <h2>Deleting</h2>
+  <p>Press Clear memory to delete one persona’s chat or all of its memory. Chats removed by Tidy memory can be restored for 30 days, then they are deleted. When you uninstall, you’re asked whether to delete your memory too. If you say no, it stays on your computer.</p>
+
+  <h2>This website</h2>
+  <p>It sets no cookies and runs no scripts. GitHub hosts it, and <a href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages">says it stores visitors’ IP addresses</a> for security. Feedback goes to GitHub and is public.</p>
+</article>
+</main>
+<footer>
+  <p>Made by <a href="https://github.com/Ricky11234">Abhinav</a>. Free to use, not for sale. <a href="LICENSE.txt">Licence</a></p>
+</footer>
+</body>
+</html>
